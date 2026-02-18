@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "4merch": {
+      "url": "https://4merch.ai/api/mcp",
+      "headers": {
+        "Authorization": "Bearer YOUR_API_KEY"
+      }
+    }
+  }
+}
